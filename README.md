@@ -204,9 +204,7 @@ cat /proc/hdal/comm/info       # HDAL free memory — watch this when corridor A
   check `/proc/hdal/comm/info`; if free memory runs out, reduce the FDT shift (e.g. 8 MB →
   4 MB) to give HDAL more room, watching that Linux stays above ~41 MB where ONVIF/RTSP
   start to fail.
-- **Factory-reset behavior is assumed, not fully verified** — the self-heal assumes a reset
-  restores `service.cfg` defaults rather than deleting the file. If a reset deletes it and
-  `router` recreates it, the self-heal would need adjusting.
+- **Factory-reset behavior is verified.
 - **A future official OTA** may reflash the FDT (its `forbid_ol_up` allows it) and revert the
   RAM split.
 
